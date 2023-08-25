@@ -2,15 +2,11 @@
 
 ![outline](https://github.com/natukin1978/mask-creator-for-inpainting/blob/main/images/outline.png)
 
-## 簡単に使いたい人向け
-
-こちらのページにWindows用の実行ファイル形式で配布してあります。
-
-https://github.com/natukin1978/mask-creator-for-inpainting/releases
+## 簡単に使いたい人向け(Windows)
 
 zipファイルをダウンロードしたら解凍してください。
 
-マスク画像を作りたい場合は、`mask_creator.exe`に画像ファイル(*.png, *.jpg)が入ったフォルダをドラッグアンドドロップしてください。
+マスク画像を作りたい場合は、`mask_creator.bat`に画像ファイル(*.png, *.jpg)が入ったフォルダをドラッグアンドドロップしてください。
 
 正常に動作したら画像ファイルのフォルダ直下に`mask_inpaint_face`というサブフォルダが作られて、
 そこにマスク画像が作られます。
@@ -19,13 +15,13 @@ Stable Diffusion WebUI (Automatic1111)で使う場合は、以下のような設
 
 ![image](https://github.com/natukin1978/mask-creator-for-inpainting/assets/84857153/2fa2c83d-f457-4a9e-9f1d-8af17e037eae)
 
-デフォルトの「ノイズ除去強度」は`0.75`になってますが、これだとちょっと高いので`0.5`前後に変更しましょう。
+デフォルトの「ノイズ除去強度」は`0.75`になってますが、これだとちょっと高いので`0.5`以下に設定すると良いでしょう。
 
 ## 補助ツール
 
 画像とマスク画像を重ねて表示するツールも追加しました。
 
-`mask_overlay.exe`に画像ファイル(*.png)が入ったフォルダをドラッグアンドドロップしてください。
+`mask_overlay.bat`に画像ファイル(*.png)が入ったフォルダをドラッグアンドドロップしてください。
 
 正しい画像フォルダの場合、ウィンドウが表示されて画像に半透明のマスク画像が表示された状態になるはずです。
 
